@@ -1,6 +1,6 @@
 ﻿<#
 =================================================================================
-README & DEPLOYMENT SCRIPT: AD DS, Enterprise CA, and AD FS for ABCCorp.Local POC
+README & DEPLOYMENT SCRIPT: AD DS, Enterprise CA, and AD FS for ABCCorpALDOPOC.Local POC
 =================================================================================
 
 OVERVIEW:
@@ -23,6 +23,21 @@ EXECUTION INSTRUCTIONS:
      Set-ExecutionPolicy Unrestricted -Scope Process -Force
   3. Run Blocks 1 through 3. The server will automatically reboot during Block 3.
   4. After the server reboots and you log back in, run Blocks 4 through 7.
+
+AD FS SERVICE ACCOUNT NOTES:
+- Interactive Prompt: Block 7 omits a service account parameter on Install-AdfsFarm, so 
+  AD FS prompts for credentials interactively during setup.
+- Account Options for the AD FS Service (adfssrv):
+  1. Group Managed Service Account (gMSA) [Recommended for Production]: A managed domain 
+     account (<domain>\<gmsa-name>$) with automatic AD password rotation. Create the gMSA 
+     in advance and pass -GroupServiceAccountIdentifier to Install-AdfsFarm for an unattended setup.
+  2. Standard Domain User Account [Quick POC]: A dedicated domain service account 
+     (e.g. ABCCorpALDOPOC\svc-adfs). 
+     If using a dedicated standard domain user account, it must be set up in Active Directory 
+     in advance (after Block 3 promotion) before running Block 7. Password rotation must also 
+     be managed manually.
+- Verify Configured Service Account:
+     Import-Module ADFS; (Get-AdfsProperties).ServiceAccountIdentity
 =================================================================================
 #>
 
