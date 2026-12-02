@@ -150,3 +150,4 @@ pktmon filter remove
 * Implement [Automating Arc SDN & NSG Provisioning on Azure Local Disconnected Operations](./articles/SDN/RunningSDNArcOnALDO.md)
 * Update [Blueprint for Lifecycle Management in Air-Gapped Environments](./articles/Update/LifecycleManagementinAirGappedEnvironments.md)
 * Guide [Architecting an Azure Local Disconnected Operations Proof of Concept](./articles/PoC/ArchitectingAnALDOPoC.md)
+* Overview [Single-Server AD DS, Enterprise CA & AD FS Automation](https://github.com/PatrickLownds/ALDO_Troubleshooting/blob/main/articles/IdentityTrustControlPlane/DeploymentOverview.md)
