@@ -19,6 +19,7 @@ Because promoting a server to a Domain Controller requires a reboot before an En
 6. **Block 6 – Issue & Import AD FS SSL Certificate:** Re-initializes the domain variables, generates a certificate request .inf file for fs.ABCCorpALDOPOC.io (including the Subject Alternative Name dns=fs.ABCCorpALDOPOC.io) using the WebServer template, submits it directly to the local Enterprise CA via CertReq, imports the issued certificate into the local machine certificate store (Cert:\\LocalMachine\\My), and retrieves its thumbprint.
 
 ![Block 6 Confirmation](./AllInOne01.png)
+*Figure 1: Block 6 SSL certificate confirmation*
 
 7. **Block 7 – AD FS Farm Deployment & Binding:** Verifies that the SSL certificate is present in Cert:\\LocalMachine\\My and deploys a new AD FS farm (Install-AdfsFarm) bound to that certificate and FQDN. Because no service account parameter is passed inline, the script pauses during this step to interactively prompt for the dedicated AD FS service account credentials (in UPN or Domain\\Username format) to complete setup.
 
