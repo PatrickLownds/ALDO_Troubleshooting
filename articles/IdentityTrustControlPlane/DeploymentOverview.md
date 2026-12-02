@@ -2,7 +2,7 @@
 
 This PowerShell script automates the end-to-end deployment of an identity and Public Key Infrastructure (PKI) proof-of-concept stack—**Active Directory Domain Services (AD DS)**, **Active Directory Certificate Services (Enterprise Root CA)**, and **Active Directory Federation Services (AD FS)**—onto a single Windows Server virtual machine.
 
-[View the PowerShell deployment script](articles/IdentityTrustControlPlane/ABCCorpPOC.ps1)
+[View the PowerShell deployment script](./ABCCorpPOC.ps1)
 
 Because promoting a server to a Domain Controller requires a reboot before an Enterprise CA can be installed, the script is divided into two execution stages across seven numbered blocks:
 
