@@ -24,6 +24,10 @@ Because promoting a server to a Domain Controller requires a reboot before an En
 
 7. **Block 7 – AD FS Farm Deployment & Binding:** Verifies that the SSL certificate is present in Cert:\\LocalMachine\\My and deploys a new AD FS farm (Install-AdfsFarm) bound to that certificate and FQDN. Because no service account parameter is passed inline, the script pauses during this step to interactively prompt for the dedicated AD FS service account credentials (in UPN or Domain\\Username format) to complete setup.
 
+![Block 7 Confirmation](./AllInOne02.png)
+
+**Figure 2:** *Block 7 AD FS farm deployment and certificate binding confirmation*
+
 ## A Quick Note on the Warnings
 
 - **Machine Restart Required:** The warning to restart is standard practice after completing core Federation Service configurations. It is recommended to perform a quick reboot of the server to ensure all AD FS Windows services and HTTP listeners initialise cleanly.
