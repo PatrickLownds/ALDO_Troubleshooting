@@ -17,6 +17,9 @@ Because promoting a server to a Domain Controller requires a reboot before an En
 4. **Block 4 – Install AD CS & AD FS Roles:** Once the administrator logs back in after the reboot, installs the ADCS-Cert-Authority and ADFS-Federation server roles along with their management tools.
 5. **Block 5 – Configure Enterprise Root CA:** Initializes the server as an EnterpriseRootCA configured with a 2048-bit RSA key, SHA-256 hashing, and a 5-year root certificate validity period (Install-AdcsCertificationAuthority).
 6. **Block 6 – Issue & Import AD FS SSL Certificate:** Re-initializes the domain variables, generates a certificate request .inf file for fs.ABCCorpALDOPOC.io (including the Subject Alternative Name dns=fs.ABCCorpALDOPOC.io) using the WebServer template, submits it directly to the local Enterprise CA via CertReq, imports the issued certificate into the local machine certificate store (Cert:\\LocalMachine\\My), and retrieves its thumbprint.
+
+![Block 6 Confirmation](./AllInOne01.png)
+
 7. **Block 7 – AD FS Farm Deployment & Binding:** Verifies that the SSL certificate is present in Cert:\\LocalMachine\\My and deploys a new AD FS farm (Install-AdfsFarm) bound to that certificate and FQDN. Because no service account parameter is passed inline, the script pauses during this step to interactively prompt for the dedicated AD FS service account credentials (in UPN or Domain\\Username format) to complete setup.
 
 ## A Quick Note on the Warnings
