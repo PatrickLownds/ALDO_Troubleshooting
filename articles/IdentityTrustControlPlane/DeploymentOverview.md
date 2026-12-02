@@ -33,12 +33,11 @@ Because promoting a server to a Domain Controller requires a reboot before an En
 - **Machine Restart Required:** The warning to restart is standard practice after completing core Federation Service configurations. It is recommended to perform a quick reboot of the server to ensure all AD FS Windows services and HTTP listeners initialise cleanly.
 - **CertAuth / UPN Warnings:** These are expected warnings in a rapid proof-of-concept environment because the standard WebServer template certificate generated only includes the primary federation FQDN (fs.SoftBankALDOPOC.io) rather than specialised certificate-auth subdomains (certauth.) or multiple enterprise UPN suffixes. For the POC, these can be safely ignored.
 
-![Warning](./AllInOne03.png)
-
-**Figure 3:** *Warning explanation*
-
-
 You can check the health of AD FS by running **Get-AdfsProperties**
+
+![AD FS Farm Properties Verification](./AllInOne03.png)
+
+**Figure 3:** *AD FS farm configuration verification via `Get-AdfsProperties`*
 
 ## Key Verification Highlights
 
