@@ -1,6 +1,6 @@
 ﻿<#
 =================================================================================
-README & DEPLOYMENT SCRIPT: AD DS, Enterprise CA, and AD FS for ABCCorpALDOPOC.Local POC
+README & DEPLOYMENT SCRIPT: AD DS, Enterprise CA, and AD FS for ABCCorpALDOPOC.io POC
 =================================================================================
 
 OVERVIEW:
@@ -171,4 +171,4 @@ if (-not $Cert) {
     Write-Host "=== Deployment Complete Successfully ===" -ForegroundColor Green
 }
 
-# When prompted, enter your domain administrator username in UPN format (e.g. Administrator@ABCCorpALDOPOC.io or ABCCorpALDOPOC\Administrator) along with your domain password.
+# When prompted, enter your ADFS service account in UPN or Domain\Username format, along with your domain password.
