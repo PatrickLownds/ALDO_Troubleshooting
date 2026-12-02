@@ -47,3 +47,7 @@ You can check the health of AD FS by running **Get-AdfsProperties**
 - Security & Response Headers: Strict Transport Security (max-age = 31536000) and modern hardening headers (X-Frame-Options: DENY) are actively provisioned.
 
 The all-in-one AD DS, AD CS, and AD FS identity proof-of-concept environment is fully built and configured ready for any ALDO customisation.
+
+![Ingress and Management Endpoint Certificates Extraction](./AllInOne04.png)
+
+**Figure 4:** *Successful extraction of Ingress and Management Endpoint certificates from the CA for ALDO deployment*
