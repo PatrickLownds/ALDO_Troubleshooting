@@ -37,7 +37,8 @@ AD FS SERVICE ACCOUNT NOTES:
      in advance (after Block 3 promotion) before running Block 7. Password rotation must also 
      be managed manually.
 - Verify Configured Service Account:
-     Import-Module ADFS; (Get-AdfsProperties).ServiceAccountIdentity
+     Import-Module ADFS; 
+     (Get-AdfsProperties).ServiceAccountIdentity
 =================================================================================
 #>
 
