@@ -6,6 +6,8 @@ A read-only PowerShell diagnostic tool used to inspect the SSL/TLS certificate p
 
 When PowerShell or .NET-based commands (such as Get-AldoExpansionPackUploadStatus or Start-AldoExpansionPackInstallation) fail with Could not create SSL/TLS secure channel, this script isolates the TLS handshake to inspect the server certificate without modifying any system configuration or sending application payloads.
 
+[View the PowerShell deployment script](./SSL-TLSDiagnosticScript.ps1)
+
 **What the Script Does**
 
 1. **Opens a TCP & TLS Socket:** Connects to the target IP and port (172.11.11.25:9443) using TcpClient and SslStream.
