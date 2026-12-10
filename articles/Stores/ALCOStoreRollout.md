@@ -39,6 +39,8 @@ Once the Azure Local cluster and Arc Resource Bridge (ARB) are live, deploy and 
 - **Networking, Storage & Identity:** Wire AKS Arc into store/cluster networking (logical networks / load balancer VIPs), storage classes backed by S2D, and cluster/workload identity or RBAC policies.
 - **Workload & Extension Onboarding:** Deploy baseline add-ons/extensions (such as monitoring, GitOps/Flux, ingress/service mesh, or disconnected/local AI/inference components) and validate workload readiness.
 
+![Azure Local - Factory to Store Deployment Framework](/articles/SSL-TLS/ALCOStoresWorkflow.png) 
+
 ## ALCO Store Rollout Governance: Roles & Responsibilities (RACI)
 
 Below is a concise RACI matrix mapping responsibilities across the six ALCO store rollout stages:
