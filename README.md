@@ -24,6 +24,7 @@ Welcome to the diagnostics and troubleshooting repository for Azure Local Discon
 * [**Mount-HPEVirtualMedia.ps1**](./Scripts/Mount-HPEVirtualMedia.ps1) — Interactive utility script using native Windows tools to build FAT16 `.img` payloads for out-of-band iLO virtual media injection.
 * [**ExportedTemplate-aldosingle.zip**](./articles/PoC/ExportedTemplate-aldosingle.zip) — Infrastructure-as-Code ARM template used in POCs for automated end-to-end deployment of single-node workload clusters.
 * [**Single-Server AD DS, Enterprise CA & AD FS Deployment Overview**](./articles/IdentityTrustControlPlane/DeploymentOverview.md) — Two-stage PowerShell deployment guide and automation walkthrough for standing up AD DS, Enterprise Root CA, and AD FS on a single Windows Server instance.
+* [**Azure Local Disconnected Operations — TLS/SSL Certificate Diagnostic Script**](./articles/SSL-TLS/SSL-TLSDiagnosticScript.md) — Read-only PowerShell diagnostic script used to inspect the SSL/TLS certificate presented by the ALDO Management Endpoint. 
 ---
 
 *Maintained by [Patrick Lownds](https://github.com/PatrickLownds) • [Contact via Email](mailto:patrick.lownds@hpe.com)*
