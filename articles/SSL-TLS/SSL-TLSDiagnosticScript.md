@@ -22,8 +22,8 @@ When PowerShell or .NET-based commands (such as Get-AldoExpansionPackUploadStatu
 2. Update \$TargetIP and \$Port if your appliance ingress uses a different IP address or port.
 3. Run the script and review the output.
 
-![SSL/TLS Diagnostic Script Output](/articles/SSL-TLS/SSL-TLSDiagnosticScript.png) 
 #### Figure 1: Output from SSL/TLS Script
+![SSL/TLS Diagnostic Script Output](/articles/SSL-TLS/SSL-TLSDiagnosticScript.png) 
 
 **Interpreting the Output**
 
