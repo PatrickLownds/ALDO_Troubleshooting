@@ -23,7 +23,7 @@ When PowerShell or .NET-based commands (such as Get-AldoExpansionPackUploadStatu
 3. Run the script and review the output.
 
 #### Figure 1: Output from SSL/TLS Script
-![SSL/TLS Diagnostic Script Output](/articles/SSL-TLS/SSL-TLSDiagnosticScript.png) 
+![SSL/TLS Diagnostic Script Output](./SSL-TLSDiagnosticScript.png)
 
 **Interpreting the Output**
 
