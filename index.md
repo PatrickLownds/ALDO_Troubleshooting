@@ -151,3 +151,4 @@ pktmon filter remove
 * Update [Blueprint for Lifecycle Management in Air-Gapped Environments](./articles/Update/LifecycleManagementinAirGappedEnvironments.md)
 * Guide [Architecting an Azure Local Disconnected Operations Proof of Concept](./articles/PoC/ArchitectingAnALDOPoC.md)
 * Overview [Single-Server AD DS, Enterprise CA & AD FS Automation](./articles/IdentityTrustControlPlane/DeploymentOverview.md)
+* Troubleshoot [TLS/SSL Certificate used to secure the Management Endpoint](./articles/SSL-TLS/SSL-TLSDiagnosticScript.md)
